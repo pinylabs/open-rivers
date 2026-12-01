@@ -13,7 +13,7 @@ const credits = [settings.hero.photo, ...chapters.map((chapter) => chapter.data.
 <footer>
   <div class="mx-auto flex max-w-page flex-wrap justify-between gap-5 px-10 pt-9 pb-13.5 text-small text-neutral-600 dark:text-neutral-400">
     <span>
-      {settings.sampleNote} Photos:
+      {settings.sampleNote} Photos:{" "}
       {credits.map((credit, i) => (
         <>
           <a class="hover:underline" href={credit.page}>{credit.name}</a>{i < credits.length - 1 ? ', ' : ''}
