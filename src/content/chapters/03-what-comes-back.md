@@ -4,7 +4,7 @@ number: 3
 kicker: What comes back
 heading: Last summer, you could see the stones.
 photo:
-  id: photo-1792510573442-f4c04272de93
+  src: ../../assets/photos/chapter-3-clear-water-over-stones.jpg
   alt: Clear water over a stony riverbed
   credit:
     name: Jonah Townsley

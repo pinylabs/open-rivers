@@ -4,7 +4,7 @@ number: 1
 kicker: The problem
 heading: Every bend of the river had a bottle in it.
 photo:
-  id: photo-1642314006854-f43cc05301cf
+  src: ../../assets/photos/chapter-1-bottle-on-the-water.jpg
   alt: A plastic bottle floating on the water
   credit:
     name: Abyan Athif

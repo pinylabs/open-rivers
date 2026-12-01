@@ -12,11 +12,6 @@ export async function getChapters() {
   return (await getCollection('chapters')).sort((a, b) => a.data.number - b.data.number);
 }
 
-/** A photo's address on Unsplash's image service, at the width it is shown. */
-export function photoUrl(id: string, width: number): string {
-  return `https://images.unsplash.com/${id}?w=${width}&q=75&auto=format&fit=crop`;
-}
-
 /** A gift as the page writes it: £4,180. */
 export function money(currency: string, value: number): string {
   return currency + value.toLocaleString('en-GB');

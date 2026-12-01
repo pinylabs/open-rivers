@@ -28,12 +28,12 @@ The pages are styled with Tailwind CSS 4. Every colour, face, size, radius and m
 
 ## Photos
 
-They are linked from Unsplash and never copied into this repository:
+The site keeps its own copies in `src/assets/photos/`, each at the width its largest place needs, under the Unsplash License. A photo in `chapters/` or `settings.json` names its file by its path, relative to that file, with what it shows and its credit; the pages draw it through Astro's `<Image>`, which writes WebP copies at the widths each place needs when the site is built.
 
-- The hero and the donate page: [Paulo Silva](https://unsplash.com/@pauloalbertosilva) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/a-river-running-through-a-forest-filled-with-lots-of-trees-T79k0zdkR1A), not copied.
-- Chapter one, the problem: [Abyan Athif](https://unsplash.com/@abyanathif) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/a-bottle-floating-on-top-of-a-body-of-water-x5bgLqFRLsg), not copied.
-- Chapter two, the clean-ups: [Vitaly Gariev](https://unsplash.com/@silverkblack) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/volunteers-cleaning-up-litter-on-a-sandy-shore-ciUuGGd1OKo), not copied.
-- Chapter three, what comes back: [Jonah Townsley](https://unsplash.com/@jonah_t) on Unsplash, [Unsplash License](https://unsplash.com/license), linked from [its page](https://unsplash.com/photos/clear-water-over-rocky-riverbed-h5zG-NqeYQo), not copied.
+- The hero and the donate page: [Paulo Silva](https://unsplash.com/@pauloalbertosilva) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/a-river-running-through-a-forest-filled-with-lots-of-trees-T79k0zdkR1A), kept as `src/assets/photos/the-river-through-woodland.jpg`.
+- Chapter one, the problem: [Abyan Athif](https://unsplash.com/@abyanathif) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/a-bottle-floating-on-top-of-a-body-of-water-x5bgLqFRLsg), kept as `src/assets/photos/chapter-1-bottle-on-the-water.jpg`.
+- Chapter two, the clean-ups: [Vitaly Gariev](https://unsplash.com/@silverkblack) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/volunteers-cleaning-up-litter-on-a-sandy-shore-ciUuGGd1OKo), kept as `src/assets/photos/chapter-2-volunteers-clearing-litter.jpg`.
+- Chapter three, what comes back: [Jonah Townsley](https://unsplash.com/@jonah_t) on Unsplash, [Unsplash License](https://unsplash.com/license), from [its page](https://unsplash.com/photos/clear-water-over-rocky-riverbed-h5zG-NqeYQo), kept as `src/assets/photos/chapter-3-clear-water-over-stones.jpg`.
 
 ## Licence
 

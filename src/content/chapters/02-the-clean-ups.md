@@ -4,7 +4,7 @@ number: 2
 kicker: The clean-ups
 heading: Then people started turning up with gloves.
 photo:
-  id: photo-1758599669064-89f1ffe5c8d8
+  src: ../../assets/photos/chapter-2-volunteers-clearing-litter.jpg
   alt: Volunteers clearing litter from the shore
   credit:
     name: Vitaly Gariev

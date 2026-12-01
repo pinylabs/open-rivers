@@ -1,29 +1,32 @@
 // The site's words, numbers and photos, kept as content so they change without touching the pages. Everything in
 // src/content is sample content about a made-up river and campaign.
-import { defineCollection } from 'astro:content';
+import { defineCollection, type SchemaContext } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-// A photo linked from Unsplash by its id (the part after images.unsplash.com/), with its credit.
-const photo = z.object({
-  id: z.string(),
-  alt: z.string(),
-  credit: z.object({
-    name: z.string(),
-    profile: z.url(),
-    page: z.url(),
-  }),
-});
+// A photo the site keeps in src/assets/photos: its file, relative to the content file, what it shows, and its credit,
+// linked to the photo's Unsplash page.
+const photo = (image: SchemaContext['image']) =>
+  z.object({
+    src: image(),
+    alt: z.string(),
+    credit: z.object({
+      name: z.string(),
+      profile: z.url(),
+      page: z.url(),
+    }),
+  });
 
 // The story's chapters, told on the home page in number order. The Markdown body is the chapter's text.
 const chapters = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/chapters' }),
-  schema: z.object({
-    number: z.number().int().positive(),
-    kicker: z.string(),
-    heading: z.string(),
-    photo,
-  }),
+  schema: ({ image }) =>
+    z.object({
+      number: z.number().int().positive(),
+      kicker: z.string(),
+      heading: z.string(),
+      photo: photo(image),
+    }),
 });
 
 // The numbers. A `wide` one is a band the width of the page; the `row` ones after the same chapter share a row.
@@ -56,7 +59,7 @@ const byOften = z.object({ once: z.string(), monthly: z.string() });
 // or a charity platform's page. `{amount}` in a sentence is the chosen gift with its currency.
 const settings = defineCollection({
   loader: file('src/content/settings.json'),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     name: z.string(),
     title: z.string(),
     description: z.string(),
@@ -69,7 +72,7 @@ const settings = defineCollection({
       highlight: z.string().default(''),
       text: z.string(),
       cue: z.string(),
-      photo,
+      photo: photo(image),
     }),
     give: z.object({
       heading: z.string(),
