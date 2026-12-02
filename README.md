@@ -4,6 +4,12 @@ A template for a campaign or a charity that tells its cause as one long story: a
 
 It is a static Astro site: no server, no database and no secret. Its donate band takes no payment; every Donate button goes to an address you set.
 
+![Open Rivers's home page](.piny/preview.webp)
+
+## Demo
+
+Coming: the demo is not live yet. The steps below run the site on your machine.
+
 ## Start it
 
 - **In Piny:** pick it in the Templates tab.
