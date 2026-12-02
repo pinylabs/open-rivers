@@ -34,7 +34,7 @@ export default defineConfig({
 			display: "swap",
 			options: {
 				variants: [
-					{ src: ["@fontsource-variable/literata/files/literata-latin-opsz-normal.woff2"], weight: "400 600", style: "normal" },
+					{ src: ["@fontsource-variable/literata/files/literata-latin-wght-normal.woff2"], weight: "400 600", style: "normal" },
 				],
 			},
 		},
