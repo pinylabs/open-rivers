@@ -1,4 +1,5 @@
 ---
+import { Font } from "astro:assets";
 // Every page's document: its title, the two faces from Google Fonts and the one stylesheet.
 import '../styles/global.css';
 import { getSettings } from '../lib/site.ts';
@@ -22,8 +23,8 @@ const fullTitle = title ? `${title} — ${settings.name}` : settings.title;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700..900&family=Literata:opsz,wght@7..72,400..600&display=swap" />
+    <Font cssVariable="--font-epilogue" preload={[{ style: "normal" }]} />
+    <Font cssVariable="--font-literata" />
   </head>
   <body>
     <slot />

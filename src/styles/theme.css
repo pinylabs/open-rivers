@@ -78,8 +78,8 @@
 
   /* Faces, loaded from Google Fonts by the layout: Epilogue at its heaviest for the headings and numbers, Literata
      for the story. Code keeps the system's monospace. */
-  --font-sans: 'Epilogue', system-ui, sans-serif;
-  --font-serif: 'Literata', Georgia, serif;
+  --font-sans: var(--font-epilogue);
+  --font-serif: var(--font-literata);
   --font-mono: ui-monospace, Menlo, monospace;
 
   /* Type scale, by size. Each keeps the browser's normal line height; `leading-*` and `tracking-*` set a use's own. */
