@@ -17,7 +17,7 @@ const amount = chosen ? money(settings.currency, chosen.data.value) : '';
   </div>
   <a class="font-sans font-extrabold underline" href="/#give">← Back to the story</a>
 
-  <script is:inline>
+  <script is:inline data-astro-rerun>
     // The gift the donate band chose, from ?amount=…&often=…, named in the thanks. With no script or no choice, the
     // heading keeps the sample's words.
     (() => {

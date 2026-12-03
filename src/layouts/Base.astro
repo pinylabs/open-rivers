@@ -1,4 +1,5 @@
 ---
+import { ClientRouter } from "astro:transitions";
 import { Font } from "astro:assets";
 // Every page's document: its title, the two faces from Google Fonts and the one stylesheet.
 import '../styles/global.css';
@@ -37,6 +38,7 @@ const share = base ? new URL("/share.jpg", base).href : "/share.jpg";
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <Font cssVariable="--font-epilogue" preload={[{ style: "normal" }]} />
     <Font cssVariable="--font-literata" />
+    <ClientRouter />
   </head>
   <body>
     <slot />
