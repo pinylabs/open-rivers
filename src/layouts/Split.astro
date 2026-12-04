@@ -16,7 +16,7 @@ const { photo } = settings.hero;
 <Base title={Astro.props.title} description={Astro.props.description}>
   <main class="grid min-h-screen grid-cols-2 max-md:grid-cols-1">
     <figure class="vt-hero overflow-hidden max-md:h-photo-band">
-      <Picture formats={["avif", "webp"]} class="block size-full object-cover" src={photo.src} widths={[700, 1000, 1400]} sizes="(max-width: 767px) 100vw, 50vw" loading="eager" alt={photo.alt} />
+      <Picture formats={["avif", "webp"]} class="block size-full object-cover" src={photo.src} widths={[400, 500, 700, 1000, 1400]} sizes="(max-width: 767px) 100vw, 50vw" loading="eager" alt={photo.alt} />
     </figure>
     <div class="flex flex-col justify-center gap-5.5 px-17.5 py-22.5 max-md:px-4.5 max-md:py-9">
       <a class="font-sans text-story font-black" href="/">{settings.name.toUpperCase()}</a>
