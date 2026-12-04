@@ -34,7 +34,7 @@ const giveWords = (often: 'once' | 'monthly', value: number) => fill(give.button
 
   <main>
     <section class="relative isolate h-screen min-h-160 overflow-hidden text-white">
-      <Picture formats={["avif", "webp"]} class="absolute inset-0 -z-2 size-full object-cover" src={hero.photo.src} widths={[800, 1600, 2400]} sizes="100vw" alt={hero.photo.alt} priority />
+      <Picture formats={["avif", "webp"]} class="absolute inset-0 -z-2 size-full object-cover" src={hero.photo.src} widths={[800, 1600, 2400]} sizes="100vw" quality={40} alt={hero.photo.alt} priority />
       <div class="absolute inset-0 -z-1 bg-linear-to-b from-primary-950/25 via-primary-950/10 via-40% to-primary-950/75"></div>
       <div class="wrap flex h-full flex-col justify-end pb-22.5">
         <h1 class="max-w-hero font-sans text-display-2xl leading-hero font-black tracking-hero max-md:text-display-xs">
